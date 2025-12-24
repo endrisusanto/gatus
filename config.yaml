@@ -1,0 +1,90 @@
+ui:
+  title: "Gatus - Endri Susanto"
+  header: "System Status"
+  description: "Status page for Endri Susanto's services"
+  logo: "/assets/logo.svg"
+
+endpoints:
+  - name: Audit
+    group: Apps
+    url: "https://audit.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: DHL Tracker
+    group: Apps
+    url: "https://dhl.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Dompet
+    group: Apps
+    url: "https://dompet.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Auto
+    group: Apps
+    url: "https://auto.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Stream
+    group: Apps
+    url: "https://stream.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Bayar
+    group: Apps
+    url: "https://bayar.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Donasi
+    group: Apps
+    url: "https://donasi.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Camera
+    group: Apps
+    url: "https://camera.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Cloud
+    group: Apps
+    url: "https://cloud.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Listrik
+    group: Apps
+    url: "https://listrik.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: IoT
+    group: Apps
+    url: "https://iot.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: Termix
+    group: Apps
+    url: "https://termix.endrisusanto.my.id"
+    interval: 1m
+    conditions:
+      - "[STATUS] == 200"
